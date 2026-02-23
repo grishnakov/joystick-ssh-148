@@ -76,3 +76,7 @@ ssh -N -L 5000:127.0.0.1:5000 ros2
 ```bash
 uv run main.py 127.0.0.1 -p 5000
 ```
+
+
+
+This results in `/dev/input/js0` existing on your raspberry pi, and will be identical to the actual logitech joystick. The buttons are mapped identically.
